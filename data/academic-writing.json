@@ -1,0 +1,7547 @@
+{
+ "id": "academic-writing",
+ "order": 2,
+ "icon": "document",
+ "title": {
+  "ru": "Академическое письмо",
+  "uz": "Akademik yozuv"
+ },
+ "languages": [
+  "uz"
+ ],
+ "sections": [
+  {
+   "id": "all",
+   "title": {
+    "ru": "Все вопросы",
+    "uz": "Barcha savollar"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "acad-001",
+   "number": 1,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lumot-axborot hujjatlariga qaysilar kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "guvohnoma, yo‘riqnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "buyruq, ko‘rsatma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ariza, bayonnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ko‘rsatma, ariza"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-002",
+   "number": 2,
+   "section": "all",
+   "question": {
+    "uz": "Pul, hujjat, qimmatbaho buyumlar yoki boshqa biror narsa olinganligini tasdiqlovchi rasmiy yozma hujjat nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ariza"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bayonnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bildirishnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tilxat"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-003",
+   "number": 3,
+   "section": "all",
+   "question": {
+    "uz": "Tilxat necha nusxada tayyorlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bir nusxada"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ikki nusxada"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ko‘p nusxada"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "bir, ikki va ko‘p nusxada tayyorlanishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-004",
+   "number": 4,
+   "section": "all",
+   "question": {
+    "uz": "Ikki yoki undan ortiq tomonning fuqarolik huquqlari va majburiyatlarini belgilash, o‘zgartirish yoki to‘xtatish yo‘lidagi kelishuvi hujjati nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "guvohnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shartnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ko‘rsatma"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-005",
+   "number": 5,
+   "section": "all",
+   "question": {
+    "uz": "Muayyan muassasa yoki ayrim shaxs o‘z nomidan ish ko‘rish uchun ikkinchi bir shaxsga ishonch bildiradigan yozma vakolatli hujjat nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "nizom"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ishonchnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ariza"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-006",
+   "number": 6,
+   "section": "all",
+   "question": {
+    "uz": "Muayyan muassasa rahbariga xizmat faoliyati bilan aloqador muhim masalalar yuzasidan yoki yuqori mansabdor shaxsga biron bir voqea va hodisa haqida xabardor qilish zarurati tug‘ilganda taqdim etiladigan mufassal yozma axborot qanday hujjat hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "farmon"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tavsifnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "bildirishnoma"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-007",
+   "number": 7,
+   "section": "all",
+   "question": {
+    "uz": "Buyruq, ko‘rsatma va farmoyishlar qaysi hujjat tarkibiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq hujjatlari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish hujjatlari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tarjimayi hol hujjatlari"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "farmon hujjatlari"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-008",
+   "number": 8,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lum bir shaxs tomonidan o‘z shaxsiy hayoti va faoliyati haqida bayon qilingan yozuv nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tavsiyanoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tarjimayi hol"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tavsifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ma’lumotnoma"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-009",
+   "number": 9,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lumotnoma o‘z xususiyati va mazmuniga ko‘ra necha guruhga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-010",
+   "number": 10,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lumotnomaning qaysi turida matn mazmunini ochib beruvchi sarlavha qo‘yiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Xizmat ma’lumotnomasida"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Shaxsiy ma’lumotnomada"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Nikoh ma’lumotnomasida"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Shifoxona ma’lumotnomasida"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-011",
+   "number": 11,
+   "section": "all",
+   "question": {
+    "uz": "Biror bir tantanali tadbirga taklif etish uchun qo‘llaniladigan yozma axborot nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tavsiyanoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklifnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tavsifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ma’lumotnoma"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-012",
+   "number": 12,
+   "section": "all",
+   "question": {
+    "uz": "Ko‘pchilikni yoki ma’lum guruhdagi shaxslarni yaqin orada (kelgusida) bo‘ladigan biron-bir tadbir, majlis, uchrashuv, shuningdek ishga, o‘qishga qabul qilish va boshqalar haqida xabardor qilish uchun qo‘llanuvchi yozma axborot nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "nizom"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "e’lon"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ariza"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-013",
+   "number": 13,
+   "section": "all",
+   "question": {
+    "uz": "Muayyan vaqt uchun rejalashtirilgan ish yoki vazifa, topshiriqlarning bajarilishi, amaliy dolzarb ishlar, xizmat va ilmiy safarlar yakuni haqida ma’lumot beruvchi hujjat nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bayonnama"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "hisobot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "bildirishnoma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-014",
+   "number": 14,
+   "section": "all",
+   "question": {
+    "uz": "Shartnoma munosabatlari muassasa bilan ayrim shaxs yoki shaxslar o‘rtasida o‘rnatilayotgan bo‘lsa, bunda tuzilajak hujjat aksar hollarda nima deb ataladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "mehnat bitimi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ma’lumotnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bildirishnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "farmoyish"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-015",
+   "number": 15,
+   "section": "all",
+   "question": {
+    "uz": "Tashkilot yoki uning tarkibiy bo‘linmalari, kichik yoki qo‘shma korxona va shu kabilar tuzilishi, huquqi, vazifalari, burchlari, ishni tashkil qilishlari tartibotini belgilaydigan huquqiy hujjat deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "nizom"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ko‘rsatma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ariza"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-016",
+   "number": 16,
+   "section": "all",
+   "question": {
+    "uz": "Bir kishi bilan ikkinchi kishi, bir tashkilot bilan ikkinchi tashkilot yoki odamlar o‘rtasidagi muayyan bir vazifani amalga oshirish maqsadida tuzilgan huquqiy hujjat…"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "guvohnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shartnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ko‘rsatma"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-017",
+   "number": 17,
+   "section": "all",
+   "question": {
+    "uz": "Shartnomalar necha nusxada tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bir nusxada"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ko‘p nusxada"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "kamida ikki nusxada"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "nusxasi belgilanmagan"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-018",
+   "number": 18,
+   "section": "all",
+   "question": {
+    "uz": "Mohiyat e’tiboriga ko‘ra buyruq hujjati qanday turlarga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "asosiy faoliyatga oid va shaxsiy tarkibiga oid"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ichki va tashqi buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "xususiy va ommabop buyruq"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat sohasiga oid va shaxsiy sohaga oid buyruq"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-019",
+   "number": 19,
+   "section": "all",
+   "question": {
+    "uz": "Tashkilot yoki muassasa rahbarining ish faoliyati doirasida amal qiladigan farmoyish hujjatlariga qaysilar kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "guvohnoma, yo‘riqnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "buyruq, ko‘rsatma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ariza, bayonnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ko‘rsatma, ariza"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-020",
+   "number": 20,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlardagi zaruriy qismlar nima deb yuritiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "blanka"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "sarlavha"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "rekvizitlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "A va B"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-021",
+   "number": 21,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlar tayyorlanish xususiyatiga ko‘ra qanday bo‘ladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "qoralama, asl nusxa, nusxa, ikkinchi nusxa, ko‘chirma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "asl nusxa, ikkinchi nusxa"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "qoralama, asl nusxa, nusxa, ko‘chirma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "qoralama, asl nusxa, ikkinchi nusxa"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-022",
+   "number": 22,
+   "section": "all",
+   "question": {
+    "uz": "Bildirishnomaning qaysi turi rahbar yoki bo‘lim mudiri nomiga yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ichki bildirishnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tashqi bildirishnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashabbus bildirishnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "axborot bildirishnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-023",
+   "number": 23,
+   "section": "all",
+   "question": {
+    "uz": "Bildirishnomaning qaysi turida ma’lum bir ishning tugallanishi haqida yoki biron-bir ko‘rsatma, tavsiya rejaning ijrosi to‘g‘risida rahbarni xabardor qilish kerak bo‘ladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ichki bildirishnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tashqi bildirishnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "hisobot bildirishnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "axborot bildirishnoma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-024",
+   "number": 24,
+   "section": "all",
+   "question": {
+    "uz": "Bildirishnomaning qaysi turi, odatda, rahbarga ma’lum muayyan jarayonning umumiy holati to‘g‘risida xabar beradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ichki bildirishnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tashqi bildirishnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "hisobot bildirishnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "axborot bildirishnoma"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-025",
+   "number": 25,
+   "section": "all",
+   "question": {
+    "uz": "Zaruriy qismlari va yozilish shakli jihatidan bildirishnomalar qaysi hujjat turiga yaqin turadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ma’lumotnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tavsiyanoma"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-026",
+   "number": 26,
+   "section": "all",
+   "question": {
+    "uz": "Shartnomalar uzog‘i bilan necha yil muddatga tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nomuayyan muddatga"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "5"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "10"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-027",
+   "number": 27,
+   "section": "all",
+   "question": {
+    "uz": "O‘zbekiston Respublikasi Fuqarolik kodeksining qaysi moddalarida vasiyatnoma, uning shakli va yozilish uslubi, turlari, uni bekor qilish va o‘zgartirish, vasiyatnoma bilan bog‘liq boshqa holatlar ko‘rsatib berilgan?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "1124-1133"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "1112-1123"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "1101-1109"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "1135-1147"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-028",
+   "number": 28,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlarning mazmuniga ko‘ra turlarini belgilang."
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "sodda hujjatlar va murakkab hujjatlar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "qolipli va namunaviy hujjatlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ichki va tashqi hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xususiy va namunaviy hujjatlar"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-029",
+   "number": 29,
+   "section": "all",
+   "question": {
+    "uz": "Ko‘pchilik yoki ma’lum guruhdagi shaxslarni yaqin orada bo‘ladigan biror tadbir haqida xabardor qilish uchun qo‘llanuvchi yozma axborot nima deyiladi ?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Tilxat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "E’lon"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Taklifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Ma’lumotnoma"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-030",
+   "number": 30,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjat insonlar o‘rtasidagi muloqot shakllaridan biri bo‘lib, uning yuzaga kelishi yozuv va masofa bilan bog‘liqdir."
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Tilxat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "E’lon"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ma’lumotnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Xat"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-031",
+   "number": 31,
+   "section": "all",
+   "question": {
+    "uz": "Biror bir tantana tadbirga taklif qilish uchun qo‘llanuvchi yozma axborotga nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Tavsifnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Tavsiyanoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Taklifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Taqriz"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-032",
+   "number": 32,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlarning qaysi qismi tashkilot nomidan so‘ng katta harflar bilan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Matn sarlavhasi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Nazorat haqida qayd"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Tashkilotning manzil ma’lumotlari"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "B va C"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-033",
+   "number": 33,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lum bir shaxsning mehnat va ijtimoiy faoliyati, shuningdek, uning o‘ziga xos hislat va fazilatlarini aks ettiruvchi rasmiy hujjatga nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Tavsiyanoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Tarjimai hol"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Tavsifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Taqriz"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-034",
+   "number": 34,
+   "section": "all",
+   "question": {
+    "uz": "Hujjat nomi va matn sarlavhasidan keyin qanday tinish belgisi qo‘yiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "vergul"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "nuqta"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ikki nuqta, qavs, tire"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "hech qanday tinish belgisi qo‘yilmaydi"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-035",
+   "number": 35,
+   "section": "all",
+   "question": {
+    "uz": "Bir voqea yoki holat (shaxsning yashash joyi, vazifasi yoki muassasa faoliyati) haqida axborot beruvchi hujjatga nima deyiladi"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Taqriz"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ariza"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Ma’lumotnoma"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-036",
+   "number": 36,
+   "section": "all",
+   "question": {
+    "uz": "Bir shaxs yoki xodim haqida ma’lumot beradigan, uni biron lavozim yoki ijtimoiy-siyosiy tashkilotga a’zo bo‘lishga tavsiya etiladigan rasmiy hujjatga nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Hisobot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Taqriz"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ariza"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Tavsiyanoma"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-037",
+   "number": 37,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi ish hujjati asosan moliya-xo‘jalik ishlarini hisobga olish, taftish o‘tkazish, baxtsiz hodisalarni baholash, turli tekshiruvlar o‘tkazilganda tuziladi."
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Hisobot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Ma’lumotnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-038",
+   "number": 38,
+   "section": "all",
+   "question": {
+    "uz": "Farmoyish nima?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Ishchi va xizmatchining xizmat faoliyatini ko‘rsatuvchi asosiy hujjat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Davlat boshqarish organi rahbarining yakka hokimligiga asoslangan huquqiy hujjat asosiy va kundalik vazifalarni hal qiluvchi hujjat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Muassasa ma’muriyati bo‘limlari rahbarlari tomonidan amaliy masalalar yuzasidan qabul qilingan hujjat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Bo‘lgan voqea, mavjud holatni bildirish mazmunidagi hujjat"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-039",
+   "number": 39,
+   "section": "all",
+   "question": {
+    "uz": "Ariza nima?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Tashkilot korxona yoki muassasa rahbari nomiga biror iltimos, taklif yoki shikoyat mazmunida yoziladigan rasmiy hujjat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Ishchi va xizmatchining xizmat faoliyatini ko‘rsatuvchi asosiy hujjat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Fuqaro shaxsini bildiruvchi va u haqda muhim ma’lumot beruvchi rasmiy hujjat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Bo‘lgan voqea, mavjud holatni bildirish mazmunidagi hujjat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-040",
+   "number": 40,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagi qoliplashgan tuzilmalar qaysi ish hujjatida qo‘llanadi:\n“… so‘m maosh bilan …lavozimiga tayinlansin” , “ … o‘z hohishiga ko‘ra …lavozimidan ozod qilinsin”"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Buyruq"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Bayonnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ma’lumotnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Bayonnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-041",
+   "number": 41,
+   "section": "all",
+   "question": {
+    "uz": "Mehnat bitimi deb ataluvchi hujjatning yana bir nomi nima?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Taqriz"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ariza"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Shartnoma"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-042",
+   "number": 42,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi ish hujjatlarida ko‘pchilikning fikri ifoda etilgani tufayli unda berildi, tuzildi, eshitildi, qaror qilindi singari so‘z va jumlalar o‘tgan zamonda, majhul nisbatda beriladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Buyruq, farmoyish"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bayonnoma, ma’lumotnoma, dalolatnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ariza, tilxat, tushuntirish xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "A va B javoblar to‘g‘ri"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-043",
+   "number": 43,
+   "section": "all",
+   "question": {
+    "uz": "Fikrni so‘z orqali ifodalash qobiliyati, mahorat, amaldagi so‘zlashuv jarayonidagi tilga nima deyiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Atama"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Madaniyat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Nutq"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ma’naviyat"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-044",
+   "number": 44,
+   "section": "all",
+   "question": {
+    "uz": "Mehnat daftarchasi atamasi qaysi javobda to‘g‘ri izohlangan?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Ishchi va xizmatchining xizmat faoliyatini ko‘rsatuvchi asosiy hujjat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Bo‘lgan voqea, mavjud holatni bildirish mazmunidagi hujjat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ma’lum bir shaxs tomonidan o‘z hayoti va faoliyatini aks ettirib yoziladigan bayonnoma hujjat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Asosan alohida nashr hisoblanadigan o‘quv qo‘llanmalar, darsliklar va monografiyalarga yozilib, ularda asarning qisqacha mazmuni, ahamiyati, kimlarga mo‘ljallab yozilganini bildirgan hujjat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-045",
+   "number": 45,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi ish hujjatida asosan alohida nashr hisoblanadigan o‘quv qo‘llanmalar, darsliklar va monografiyalarga yozilib, ularda asarning qisqacha mazmuni, ahamiyati, kimlarga mo‘ljallab yozilgani o‘z ifodasini topadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Ariza"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Annotatsiya"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Bayonnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Taqriz"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-046",
+   "number": 46,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagi qaysi hujjat bir necha kishi tomonidan tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Ma’lumotnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Tushuntirish xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Ariza"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-047",
+   "number": 47,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi ish hujjati rejalashtirilgan ishlarning qanday amalga oshirilganligi to‘g‘risida taqdimot tarzida tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Hisobot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Bayonnoma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-048",
+   "number": 48,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjat turi kun tartibi, qaror kabi qismlardan iborat?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bayonnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "e’lon"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "farmoyish"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-049",
+   "number": 49,
+   "section": "all",
+   "question": {
+    "uz": "Buyruq, ko‘rsatma, farmoyish kabi hujjatlar xizmat mavqeyiga ko‘ra qanday hujjatlar hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashkiliy hujjatlar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish hujjatlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ma’lumotsimon-axborot hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "shaxsiy hujjatlar"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-050",
+   "number": 50,
+   "section": "all",
+   "question": {
+    "uz": "Ko‘chirma olinadigan hujjat turini belgilang."
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq, bayonnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tilxat, ishonchnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "farmoyish, dalolatnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tavsifnoma, tavsiyanoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-051",
+   "number": 51,
+   "section": "all",
+   "question": {
+    "uz": "Dalolatnoma qanday qismlardan tashkil topadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "kirish , asosiy qism, xulosa"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "kirish, maxsus qaydlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "kirish, umumiy tekshiruvlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kirish va ta’kid"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-052",
+   "number": 52,
+   "section": "all",
+   "question": {
+    "uz": "Dalolatnoma, asosan, necha nusxada tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-053",
+   "number": 53,
+   "section": "all",
+   "question": {
+    "uz": "Ishonchnomalar uzog‘i bilan qancha muddatga beriladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "6 oy"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3 oy"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "3 yil"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "nomuayyan muddatga"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-054",
+   "number": 54,
+   "section": "all",
+   "question": {
+    "uz": "Muayyan ish-harakatni bajarishga vakolat berish kim tomonidan rasmiylashtirilishiga qarab ishonchnomalar qanday turlarga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ichki va tashqi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "umumiy va xususiy"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "rasmiy va norasmiy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy va shaxsiy"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-055",
+   "number": 55,
+   "section": "all",
+   "question": {
+    "uz": "Ayrim shaxs tomonidan boshqa bir shaxsga muayyan ishni bajarish uchun ishonch bildirilib berilgan yozma hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "shaxsiy ishonchnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rasmiy ishonchnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "norasmiy ishonchnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "oddiy ishonchnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-056",
+   "number": 56,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lumotnomaning qaysi turi jo‘natma hujjatlar daftariga qayd etiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "shaxsiy ma’lumotnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "xizmat ma’lumotnomasi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ichki xizmat ma’lumotnomasi"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "barchasi"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-057",
+   "number": 57,
+   "section": "all",
+   "question": {
+    "uz": "Tavsifnomaning asosiy zaruriy qismlari qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "matn, imzo, sana"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tavsiflanayotgan shaxs haqida asosiy ma’lumot va hujjat nomi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ismi sharifi, tug‘ilgan yili, manzili"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "millati, ma’lumoti, lavozimi"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-058",
+   "number": 58,
+   "section": "all",
+   "question": {
+    "uz": "Tavsifnoma matni nechanchi shaxs tilidan bayon qilinadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-059",
+   "number": 59,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjat turida “intizomli”, “mehnatsevar”, “talabchan”, “tashabbuskor” kabi sifatlardan foydalaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tavsifnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tarjimayi hol"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-060",
+   "number": 60,
+   "section": "all",
+   "question": {
+    "uz": "Tavsiyanomaning tavsifnomadan farqi nimada?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "faqat ijobiy xususiyatlarning ko‘rsatilishida"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "salbiy jihatlarning ko‘rsatilishida"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ijobiy va salbiy xususiyatlar qayd etilishida"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ikkalasi bir hujjat hisoblanadi"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-061",
+   "number": 61,
+   "section": "all",
+   "question": {
+    "uz": "Telegramma qanday uslubda yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "rasmiy- publitsistik uslubda"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "“telegraf uslubi”da"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "publitsistik uslubda"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ilmiy uslubda"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-062",
+   "number": 62,
+   "section": "all",
+   "question": {
+    "uz": "Telefonogramma necha nusxada tayyorlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "1"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "4"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-063",
+   "number": 63,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri javob talab qiladigan xatlar sirasiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ilova xat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "da’vo xat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tasdiq xat"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-064",
+   "number": 64,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri javob talab qilmaydigan xatlar sirasiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "so‘rov xat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "da’vo xat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "iltimos xat"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-065",
+   "number": 65,
+   "section": "all",
+   "question": {
+    "uz": "Xizmat xatlari necha qismlardan iborat bo‘ladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "1"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-066",
+   "number": 66,
+   "section": "all",
+   "question": {
+    "uz": "Xizmat xatlarining kirish qismida nimalar ifodalanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "xat bilan tegishli muassasaga murojaat qilishga majbur etuvchi sabab ko‘rsatiladi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "xatda qo‘yilayotgan masalani hal qilish zarurligi dalillar asosida bayon qilinadi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "xat yozishdan ko‘zlangan asosiy maqsad ifodalanadi"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xat kim tomonidan yozilgani qayd etiladi"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-067",
+   "number": 67,
+   "section": "all",
+   "question": {
+    "uz": "Xizmat xatlarining ikkinchi qismida nimalar ifodalanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "xat bilan tegishli muassasaga murojaat qilishga majbur etuvchi sabab ko‘rsatiladi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "xatda qo‘yilayotgan masalani hal qilish zarurligi dalillar asosida bayon qilinadi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "xat yozishdan ko‘zlangan asosiy maqsad ifodalanadi"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xat kim tomonidan yozilgani qayd etiladi"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-068",
+   "number": 68,
+   "section": "all",
+   "question": {
+    "uz": "Xizmat xatlarining xulosa qismida nimalar ifodalanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "xat bilan tegishli muassasaga murojaat qilishga majbur etuvchi sabab ko‘rsatiladi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "xatda qo‘yilayotgan masalani hal qilish zarurligi dalillar asosida bayon qilinadi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "xat yozishdan ko‘zlangan asosiy maqsad ifodalanadi"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xat kim tomonidan yozilgani qayd etiladi"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-069",
+   "number": 69,
+   "section": "all",
+   "question": {
+    "uz": "Xizmat xatlari, asosan, necha nusxada tayyorlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "1"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "4"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-070",
+   "number": 70,
+   "section": "all",
+   "question": {
+    "uz": "Bunday xatlardan ko‘zlangan maqsad ma’lum tashkilot yoki shaxsni amalga oshirilayotgan tadbirdan xabardor qilishdir. Gap qaysi xat turi haqida ketmoqda?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ilova xat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kafolat xati"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-071",
+   "number": 71,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lum bir muassasaning boshqa bir idora yoki transport tashkilotlariga nisbatan talab va e’tirozlari bayon qilinadigan xat turi qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kafolat xati"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-072",
+   "number": 72,
+   "section": "all",
+   "question": {
+    "uz": "Xatni qabul qilib oluvchilarni jo‘natiladigan hujjatlar haqida yozma habardor qilish uchun qo‘llanuvchi qisqacha xabar qog‘ozi qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ilova xati"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-073",
+   "number": 73,
+   "section": "all",
+   "question": {
+    "uz": "Muassasalar ma’lum bir ishni amalga oshirish yoki tugatish maqsadida boshqa muassasalarga rasmiy xat asosida murojaat qilishadi. Bunday o‘zaro yozishmalar qaysi xat turi orqali amalga oshiriladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "iltimos xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kafolat xati"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-074",
+   "number": 74,
+   "section": "all",
+   "question": {
+    "uz": "Muayyan bir shart yoki va’dani tasdiqlash maqsadida tuziladigan hujjat turi qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kafolat xati"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-075",
+   "number": 75,
+   "section": "all",
+   "question": {
+    "uz": "Javob talab qilinadigan bu xat turida ma’lumotlar, hujjatlar yoki boshqa narsalar so‘raladi. Ushbu ma’lumot qaysi hujjat haqida?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kafolat xati"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-076",
+   "number": 76,
+   "section": "all",
+   "question": {
+    "uz": "Ma’lum bir muassasa tomonidan yuboriladigan iltimos va so‘rovlarga javob tarzida yoziladigan xat turi qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tasdiq xat"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-077",
+   "number": 77,
+   "section": "all",
+   "question": {
+    "uz": "Bir tarmoqqa tegishli quyi muassasalarning barchasiga bir xil mazmundagi xabarni yetkazadigan rasmiy hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "axborot xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "farmoyish xati"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-078",
+   "number": 78,
+   "section": "all",
+   "question": {
+    "uz": "Bu hujjatni tuzishdan asosiy maqsad sodir bo‘lgan voqa-hodisalarni yoki mavjud holatlarni qonuniy-huquqiy jihatdan isbotlash yoki tasdiqlashdir. Bu qaysi hujjat?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bildirgi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tushuntirish xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "hisobot"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-079",
+   "number": 79,
+   "section": "all",
+   "question": {
+    "uz": "Qonun yoki boshqa me’yoriy hujjatlarni tushuntirish maqsadida chiqariladigan huquqiy hujjat bu –"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nizom"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ustav"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "yo‘riqnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tushuntirish xati"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-080",
+   "number": 80,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri tashkiliy hujjatlar sirasiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "yo‘riqnoma, nizom, shartnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "guvohnoma, ariza, buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq, ko‘rsatma, farmoyish"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "e’lon, hisobot, vasiyatnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-081",
+   "number": 81,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri ma’lumot-axborot hujjatlari sirasiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "yo‘riqnoma, nizom, shartnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "guvohnoma, ariza, buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq, ko‘rsatma, farmoyish"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "e’lon, hisobot, vasiyatnoma"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-082",
+   "number": 82,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri farmoyish hujjatlari sirasiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "yo‘riqnoma, nizom, shartnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "guvohnoma, ariza, buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq, ko‘rsatma, farmoyish"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "e’lon, hisobot, vasiyatnoma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-083",
+   "number": 83,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri xizmat yozishmalari hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "yo‘riqnoma, nizom, shartnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "guvohnoma, ariza, buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "adres, taklifnoma, farmoyish xat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "e’lon, hisobot, vasiyatnoma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-084",
+   "number": 84,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri xodimlar faoliyatiga doir hujjatlar hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "yo‘riqnoma, nizom, shartnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "guvohnoma, ariza, buyruq"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "buyruq, ko‘rsatma, farmoyish"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "mehnat daftarchasi, shaxsiy hujjatlar yig‘ma jildi"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-085",
+   "number": 85,
+   "section": "all",
+   "question": {
+    "uz": "Davlatlararo yozishmalarning eng asosiy va keng tarqalgan turi qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rasmiy xatlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "memorandumlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "diplomatik qaydnomalar"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-086",
+   "number": 86,
+   "section": "all",
+   "question": {
+    "uz": "Buyruq matni qanday qismlardan tashkil topadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "kirish va farmoyish qismi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "kirish, maqsad"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "kirish, sabab, xulosa"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kirish, asos, xulosa"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-087",
+   "number": 87,
+   "section": "all",
+   "question": {
+    "uz": "O‘zbekiston Respublikasi Mehnat kodeksiga binoan xodimning mehnat stajini tasdiqlovchi hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "mehnat daftarchasi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "mehnat shartnomasi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ma’lumotnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rahbarning buyrug‘i"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-088",
+   "number": 88,
+   "section": "all",
+   "question": {
+    "uz": "Xodimning shaxsiy hujjatlar yig‘majildi qachon rasmiylashtiriladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Ishga qabul qilish haqida buyruq chiqqanidan keyin"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Xodim ishga kirish haqida ariza bergandan keyin"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Xodimning rahbarga og‘zaki murojaatidan keyin"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Hujjatlarni rasmiylashtirish uchun ma’lum bir vaqt belgilanmagan"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-089",
+   "number": 89,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlar oqimi necha turga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-090",
+   "number": 90,
+   "section": "all",
+   "question": {
+    "uz": "Boshqa tashkilotlardan keladigan hujjatlar qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Olinma hujjatlar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Jo‘natma hujjatlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ichki hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Tashqi hujjatlar"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-091",
+   "number": 91,
+   "section": "all",
+   "question": {
+    "uz": "Boshqa tashkilotlarga yuboriladigan hujjatlar qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Olinma hujjatlar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Jo‘natma hujjatlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ichki hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Tashqi hujjatlar"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-092",
+   "number": 92,
+   "section": "all",
+   "question": {
+    "uz": "Tashkilotning ichida tuzilib, boshqaruv jarayonida xodimlar tomonidan foydalaniladigan hujjatlar qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "Olinma hujjatlar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "Jo‘natma hujjatlar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "Ichki hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Shaxsiy hujjatlar"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-093",
+   "number": 93,
+   "section": "all",
+   "question": {
+    "uz": "O‘zbekiston Respublikasi Prezidenti devoni va Vazirlar Mahkamasidan olingan hujjatlar, olingandan so‘ng qancha muddat mobaynida ijro etuvchilarga yetkaziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "uch kun muddatda"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bir kun muddatda"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bir soat ichida"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "bir hafta mobaynida"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-094",
+   "number": 94,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatning asl munosabat belgisi qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "rezolyutsiya"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rekvizit"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "aksiz marka"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ustxat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-095",
+   "number": 95,
+   "section": "all",
+   "question": {
+    "uz": "Vazirlar Mahkamasining topshiriqlari agar boshqa muddat belgilanmagan bo‘lsa, hujjat jo‘natilgan kundan boshlab qancha muddat ichida bajarilishi kerak?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "10 kun"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "20 kun"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "1 oy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "1 hafta"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-096",
+   "number": 96,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlar yig‘majildlari yig‘ma nomenklaturasi kim tomonidan tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "kotib"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "umumiy bo‘lim"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "devonxona"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "barchasi"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-097",
+   "number": 97,
+   "section": "all",
+   "question": {
+    "uz": "Arxivdan olingan hujjatlar qancha muddat ichida yana arxivga qaytarilishi kerak?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "10 kun"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "15 kun"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "20 kun"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "1 oy"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-098",
+   "number": 98,
+   "section": "all",
+   "question": {
+    "uz": "Bo‘lgan voqea yoki mavjud holatlarni bildirish-axborot berish mazmunini ifodalaydigan hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "dalolatnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ma’lumotnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tushuntirish xati"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "axborot xati"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "suggested",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-099",
+   "number": 99,
+   "section": "all",
+   "question": {
+    "uz": "Shartnomalar qanday usulda tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "og‘zaki"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "yozma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "majburiy va ixtiyoriy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "A va B"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "suggested",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-100",
+   "number": 100,
+   "section": "all",
+   "question": {
+    "uz": "Arizalarning qaysi turi nisbatan ko‘proq qo‘llaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "iltimos va shikoyat mazmunidagi arizalar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "da’vo arizalari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "taklif mazmunini aks ettiruvchi arizalar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "sodda arizalar"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-101",
+   "number": 101,
+   "section": "all",
+   "question": {
+    "uz": "Tegishlilik jihatiga ko‘ra hujjatlar qanday turlarga ajratiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "rasmiy va shaxsiy"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ichki va tashqi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "sodda va murakkab"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xususiy, namunaviy va qolipli"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-102",
+   "number": 102,
+   "section": "all",
+   "question": {
+    "uz": "Ma’muriy-boshqaruv faoliyatida xizmat mavqeyiga ko‘ra hujjatlar qanday tasniflanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashkiliy, farmoyish, ma’lumot-axborot, xizmat yozishmalari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ilmiy, farmoyish, axborot, xizmat yozishmalari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy, rasmiy, ma’lumot-axborot, xizmat yozishmalari"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tashkiliy, farmoyish, ma’lumot-axborot, shaxsiy"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-103",
+   "number": 103,
+   "section": "all",
+   "question": {
+    "uz": "Tarjimayi hol hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-104",
+   "number": 104,
+   "section": "all",
+   "question": {
+    "uz": "Bayonnoma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-105",
+   "number": 105,
+   "section": "all",
+   "question": {
+    "uz": "Vasiyatnoma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-106",
+   "number": 106,
+   "section": "all",
+   "question": {
+    "uz": "Dalolatnoma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-107",
+   "number": 107,
+   "section": "all",
+   "question": {
+    "uz": "Tavsiyanoma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-108",
+   "number": 108,
+   "section": "all",
+   "question": {
+    "uz": "Buyruq hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-109",
+   "number": 109,
+   "section": "all",
+   "question": {
+    "uz": "Guvohnoma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-110",
+   "number": 110,
+   "section": "all",
+   "question": {
+    "uz": "Nizom hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-111",
+   "number": 111,
+   "section": "all",
+   "question": {
+    "uz": "Ta’tillar grafigi hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-112",
+   "number": 112,
+   "section": "all",
+   "question": {
+    "uz": "Adres hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-113",
+   "number": 113,
+   "section": "all",
+   "question": {
+    "uz": "Telegramma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "suggested",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-114",
+   "number": 114,
+   "section": "all",
+   "question": {
+    "uz": "Axborot xat hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-115",
+   "number": 115,
+   "section": "all",
+   "question": {
+    "uz": "Ilova xat hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-116",
+   "number": 116,
+   "section": "all",
+   "question": {
+    "uz": "Kafolat xat hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-117",
+   "number": 117,
+   "section": "all",
+   "question": {
+    "uz": "Tasdiq xat hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-118",
+   "number": 118,
+   "section": "all",
+   "question": {
+    "uz": "Xat hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-119",
+   "number": 119,
+   "section": "all",
+   "question": {
+    "uz": "Ko‘rsatma hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-120",
+   "number": 120,
+   "section": "all",
+   "question": {
+    "uz": "Farmoyish hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-121",
+   "number": 121,
+   "section": "all",
+   "question": {
+    "uz": "Hisobot hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-122",
+   "number": 122,
+   "section": "all",
+   "question": {
+    "uz": "E’lon hujjatchilikning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-123",
+   "number": 123,
+   "section": "all",
+   "question": {
+    "uz": "Hujjat turli tashkilotlarga jo‘natilayotganda “Oluvchilar” rekviziti ko‘pi bilan qancha bo‘lishi kerak?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "5"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "6"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "7"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-124",
+   "number": 124,
+   "section": "all",
+   "question": {
+    "uz": "Lotincha “ko‘rilgan”, “qarab chiqilgan” ma’nolarini anglatuvchi so‘z?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "viza"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rezolyutsiya"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "rekvizit"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "akt"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-125",
+   "number": 125,
+   "section": "all",
+   "question": {
+    "uz": "Amaliyotda biron-bir hujjatni tayyorlagan shaxsning bu hujjatga mas’ulligini tasdiqlovchi imzosini, shuningdek, mansabdor shaxsning muayyan hujjatdagi fikrga (iltimos yoki talabga) roziligini anglatadi. Ushbu fikr nima haqida?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "viza"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rezolyutsiya"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "rekvizit"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "akt"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-126",
+   "number": 126,
+   "section": "all",
+   "question": {
+    "uz": "Qolipli hujjatlarda qanday axborotlar aks etadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "o‘zgarmas"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "o‘zgaruvchan"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "doimiy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "A va B"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-127",
+   "number": 127,
+   "section": "all",
+   "question": {
+    "uz": "Yo‘riqnomaning zaruriy qismlari nechta?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "5"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "6"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "7"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-128",
+   "number": 128,
+   "section": "all",
+   "question": {
+    "uz": "Tashkilot blankasida tuzilib, lavozimlar ro‘yxati, shtat birligi soni, lavozim maoshlari, ustamalar, ish haqining oylik fondi to‘g‘risidagi ma’lumotlarni o‘zida aks ettiruvchi hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "shtat jadvali"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shtat yo‘riqnomasi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "mehnat bitimi"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "shartnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-129",
+   "number": 129,
+   "section": "all",
+   "question": {
+    "uz": "Turli yig‘ilish, kengash va boshqa turli xil anjumanlarning borishini, majlis qatnashchilarining chiqishlarini va ular qabul qilgan qarorlarni aniq, siqiq holda qayd qiluvchi rasmiy hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bayonnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bildirgi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "dalolatnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "guvohnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-130",
+   "number": 130,
+   "section": "all",
+   "question": {
+    "uz": "Qanday bildirishnomalar rahbar shaxs yoki bo‘lim mudiri nomiga yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ichki"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "tashqi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashabbus"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "hisobot"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-131",
+   "number": 131,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlar matniga qo‘yiladigan eng muhim talablardan biri – bu…"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "xolislik"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rasmiylik"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "an’anaviylik"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "yagonalik"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-132",
+   "number": 132,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlar tilida qaysi turkumga oid so‘zlar ko‘p qo‘llaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "sifat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "fe’l"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "olmosh"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-133",
+   "number": 133,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlarning mohiyati va maqsadiga muvofiq ravishda ularda qanday gaplar deyarli qo‘llanilmaydi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "inkor gap"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "undov gap"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘roq gap"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "B va C"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-134",
+   "number": 134,
+   "section": "all",
+   "question": {
+    "uz": "Hujjatlar tili nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I va II shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "I va III shaxs"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-135",
+   "number": 135,
+   "section": "all",
+   "question": {
+    "uz": "Farmoyish hujjatlari nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-136",
+   "number": 136,
+   "section": "all",
+   "question": {
+    "uz": "Arizalar, odatda, nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-137",
+   "number": 137,
+   "section": "all",
+   "question": {
+    "uz": "Tushuntirish xati nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-138",
+   "number": 138,
+   "section": "all",
+   "question": {
+    "uz": "Buyruq nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-139",
+   "number": 139,
+   "section": "all",
+   "question": {
+    "uz": "Farmoyish nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-140",
+   "number": 140,
+   "section": "all",
+   "question": {
+    "uz": "Ko‘rsatma nechanchi shaxs tilidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "I shaxs"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "II shaxs"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "III shaxs"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "vaziyatga qarab turlicha bo‘lishi mumkin"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-141",
+   "number": 141,
+   "section": "all",
+   "question": {
+    "uz": "“Sizga …ni ma’lum qilamiz”, “Sizda …ni bildiramiz”, “Sizga …ni eslatamiz”, “…yordam tariqasida…”, “…qaroriga muvofiq ravishda…” kabi qoliplashgan birikmalardan qaysi hujjat turlarida foydalaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruqda"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyishda"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "arizada"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalarida"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-142",
+   "number": 142,
+   "section": "all",
+   "question": {
+    "uz": "Kafillik shartnomasi kimlar o‘rtasida tuziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "“Kafil” va “Lizing oluvchi”"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "“Kafil” va “Lizing beruvchi”"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "“Kafil”, “Lizing oluvchi” va “Lizing beruvchi”"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "bunday shartnoma turi mavjud emas"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-143",
+   "number": 143,
+   "section": "all",
+   "question": {
+    "uz": "Mohiyat e’tibori bilan buyruqlar necha guruhga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-144",
+   "number": 144,
+   "section": "all",
+   "question": {
+    "uz": "Mohiyat e’tibori bilan buyruqlar qanday bo‘ladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "asosiy faoliyatga oid va kadrlar shaxsiy tarkibiga oid"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ichki va tashqi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "umumiy va xususiy"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "asosiy va shaxsiy"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-145",
+   "number": 145,
+   "section": "all",
+   "question": {
+    "uz": "Buyruqning farmoyish qismida “Buyuraman” so‘zidan keyin qanday tinish belgi ishlatiladi”"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nuqta"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ikki nuqta"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "nuqtali vergul"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tinish belgi ishlatilmaydi"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-146",
+   "number": 146,
+   "section": "all",
+   "question": {
+    "uz": "Farmoyishlarda fe’l qanday shaklda bo‘ladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "majhul nisbatda"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "aniq nisbatda"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "harakat nomi shaklida"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xabar maylida"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-147",
+   "number": 147,
+   "section": "all",
+   "question": {
+    "uz": "Idoralarda axborot-metodik tusdagi masalalar, shuningdek, buyruqlar, yo‘riqnomalar va boshqa hujjatlarning ijrosi bilan bog‘liq tashkiliy masalalar yuzsidan chiqaridigan huquqiy hujjat bu …"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmon"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ko‘rsatma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ko‘chirma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-148",
+   "number": 148,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjat turida “..buyruqni bajarish uchun”, “Yuklayman”, “Tavsiya etaman” kabi birikmalar qo‘llaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "buyruq"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmon"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ko‘rsatma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "ko‘chirma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-149",
+   "number": 149,
+   "section": "all",
+   "question": {
+    "uz": "Da’vo arizalari xizmat arizalaridan nimasi bilan farq qiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "to‘rtburchak muhrning bo‘lmasligi bilan"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farq qilmaydi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bir necha shaxs tomonidan yozilganligi bilan"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "to‘rtburchak muhri bilan"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-150",
+   "number": 150,
+   "section": "all",
+   "question": {
+    "uz": "Vasiyatnoma bo‘yicha qanday shaxslar merosxo‘r bo‘la oladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "faqat farzandlari va yaqin qarindoshlari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "har qanday shaxs, kooperativ va jamoat tashkilotlari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "faqat farzandlari"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "turmush o‘rtog‘i va farzandlarigina merosxo‘r bo‘ladi"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-151",
+   "number": 151,
+   "section": "all",
+   "question": {
+    "uz": "Qanday vasiyatnomalar yozma shaklda tuzilgan hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "notarial tasdiqlangan vasiyatnomalar"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "notarial tasdiqlangan vasiyatnomalarga tenglashtirilgan vasiyatnomalar"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "A va B"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "har qanday vasiyatnomalar"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-152",
+   "number": 152,
+   "section": "all",
+   "question": {
+    "uz": "Tasdiqlanishiga ko‘ra shaxsiy ishonchnomalar necha turga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-153",
+   "number": 153,
+   "section": "all",
+   "question": {
+    "uz": "Tasdiqlanishiga ko‘ra shaxsiy ishonchnomalar qanday turlarga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "yozma va bosma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "oddiy va notarial"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tasdiqlangan va tasdiqlanmagan"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "notarial va tasdiqlanmagan"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "suggested",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-154",
+   "number": 154,
+   "section": "all",
+   "question": {
+    "uz": "Ishonchnoma bergan shaxs qachon ishonchnomani bekor qilishi mumkin?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ishonchnomani olgan shaxs vafot etsa"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "ishonchnomaning muddati tugasa"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ishonchnomani olgan shaxs uni olishdan bosh tortsa"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "istalgan paytda"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-155",
+   "number": 155,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysisi e’lonning bir turi hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bildirgi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bildirish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "taklifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "axborot xati"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-156",
+   "number": 156,
+   "section": "all",
+   "question": {
+    "uz": "Konsert, kinofilmlar namoyishi va teatr tomoshalari haqidagi e’lon qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bildirgi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "bildirish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "taklifnoma"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "afisha"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-157",
+   "number": 157,
+   "section": "all",
+   "question": {
+    "uz": "Pochta jo‘natmalari ustidagi yozuv, jo‘natma yetib borishi kerak bo‘lgan joy va shaxs yoki muassasa nomini ko‘rsatuvchi qism qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "manzil"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "xatjild"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "adres"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "A va C"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-160",
+   "number": 160,
+   "section": "all",
+   "question": {
+    "uz": "Xatjilddagi shartli raqamlar uning qaysi qismiga yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "o‘ng tomon tepasiga"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "chap tomon pastidagi maxsus joyga"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "shartli raqam bo‘lmaydi"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "Chap tomon yuqori qismiga"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-161",
+   "number": 161,
+   "section": "all",
+   "question": {
+    "uz": "“Hujjat” so‘zi qaysi tildan olingan?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "arab"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "fors"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "turk"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "o‘zbek"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-162",
+   "number": 162,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilardan qaysi biri shartnoma jo‘natilganligini tasdiqlovchi dalil hisoblanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "talabnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "iltimos xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ilova xat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "suggested",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-163",
+   "number": 163,
+   "section": "all",
+   "question": {
+    "uz": "Quyidagilarning qaysi birida kirish so‘z va kirish birikmalar ko‘p qo‘llaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "diplomatik yozishmalarda"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shaxsiy xatlarda"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "arizalarda"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tavsiyanomada"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-164",
+   "number": 164,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjat turida iboralardan unumli foydalaniladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "diplomatik yozishmalarda"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "rasmiy uslubda iboralar deyarli qo‘llanilmaydi"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "arizalarda"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "tavsiyanomada"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-165",
+   "number": 165,
+   "section": "all",
+   "question": {
+    "uz": "Notalar qaysi hujjat turi tarkibiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot hujjatlari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish hujjatlari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "suggested",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-166",
+   "number": 166,
+   "section": "all",
+   "question": {
+    "uz": "Bayonotlar qaysi hujjat turi tarkibiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot hujjatlari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish hujjatlari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-167",
+   "number": 167,
+   "section": "all",
+   "question": {
+    "uz": "Diplomatik qaydnomalar qaysi hujjat turi tarkibiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot hujjatlari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish hujjatlari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-168",
+   "number": 168,
+   "section": "all",
+   "question": {
+    "uz": "Memorandumlar qaysi hujjat turi tarkibiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ma’lumot-axborot hujjatlari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "farmoyish hujjatlari"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "tashkiliy hujjatlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "xizmat yozishmalari"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-169",
+   "number": 169,
+   "section": "all",
+   "question": {
+    "uz": "Davlat boshliqlari, prezidentlar, vazirlar, elchilar, va boshqa yuqori mansabdor shaxslar orasidagi yozishmalar qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-170",
+   "number": 170,
+   "section": "all",
+   "question": {
+    "uz": "Hozirgi kunda jahon hamjamiyatida notalarning necha turi keng qo‘llanilmoqda?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-171",
+   "number": 171,
+   "section": "all",
+   "question": {
+    "uz": "Hozirgi kunda jahon hamjamiyatida notalarning qaysi turlari keng qo‘llanilmoqda?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "ichki va tashqi"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "verbal va noverbal"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "shaxsiy va verbal"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "shaxsiy va umumiy"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-172",
+   "number": 172,
+   "section": "all",
+   "question": {
+    "uz": "Milliy bayramlar bilan qutlash uchun yuborilgan yozishma notaning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashqi nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shaxsiy nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "umumiy nota"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-173",
+   "number": 173,
+   "section": "all",
+   "question": {
+    "uz": "Ishonch yorliqlarini topshirish uchun yuborilgan yozishma notaning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashqi nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shaxsiy nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "umumiy nota"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-174",
+   "number": 174,
+   "section": "all",
+   "question": {
+    "uz": "Davlatning tashkil topgan yoki mustaqillik e’lon qilingan kuni bilan qutlash uchun yuborilgan yozishma notaning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashqi nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shaxsiy nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "umumiy nota"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-175",
+   "number": 175,
+   "section": "all",
+   "question": {
+    "uz": "Prezidentlik saylovi yoki referendum munosabati bilan qutlash uchun yuborilgan yozishma notaning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashqi nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shaxsiy nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "umumiy nota"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-176",
+   "number": 176,
+   "section": "all",
+   "question": {
+    "uz": "Elchixona, vakolatxonalarning ochilishi munosabati bilan yuborilgan yozishma notaning qaysi turiga kiradi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashqi nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "shaxsiy nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "umumiy nota"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-177",
+   "number": 177,
+   "section": "all",
+   "question": {
+    "uz": "Hozirgi davrda davlatlararo tashqi aloqalarda eng ko‘p qo‘llanuvchi hujjat turi qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "memorandumlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "esdalik yozishmalari"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-178",
+   "number": 178,
+   "section": "all",
+   "question": {
+    "uz": "Tashqi ishlar vazirliklari, elchixonalar, vakolatxonalarning asosiy yozishmasi qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "memorandumlar"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "esdalik yozishmalari"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-179",
+   "number": 179,
+   "section": "all",
+   "question": {
+    "uz": "Verbal notalarda qanday masalalar yoritiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "viza berish"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "elchixonalar va vakolatxonalardagi o‘zgarishlardan xabardor qilish"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "biror joyga deligatsiya jo‘natish"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "barchasi to‘g‘ri"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-180",
+   "number": 180,
+   "section": "all",
+   "question": {
+    "uz": "Notaning qaysi qismida murojaat qismi bo‘lmaydi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "shaxsiy nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "verbal nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "noverbal nota"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "barchasida murojaat qismi bo‘ladi"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-181",
+   "number": 181,
+   "section": "all",
+   "question": {
+    "uz": "Rasmiy xatlar kim tomonidan yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "mansabdor shaxs tomonidan"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "vazir tomonidan"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "elchi tomonidan"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "prezident tomonidan"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-182",
+   "number": 182,
+   "section": "all",
+   "question": {
+    "uz": "Biror mamlakatning davlat ahamiyatiga ega masalalar yuzasidan bergan murojaatnomasi …"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-183",
+   "number": 183,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjatda jahon hamjamiyatiga taalluqli masalalar: urush va tinchlik, chegara xavfsizligi, mamlakat ichki ishlariga aralashishga nisbatan raddiya berish kabi masalalar yoritiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-184",
+   "number": 184,
+   "section": "all",
+   "question": {
+    "uz": "Qabul qilingan xalqaro shartnomalar, bitim va muzokaralar yuzasidan kengaytirilgan ma’lumot beruvchi hujjat bu…"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "esdalik yozishmalari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-185",
+   "number": 185,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjatda shartnoma bitimlarning amal qilishi va kuchga kirishining o‘zaro kelishilgan qonun-qoidalari bayon etiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "esdalik yozishmalari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-186",
+   "number": 186,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjatda shartnoma bitimlarning amal qilishi va kuchga kirishining o‘zaro kelishilgan qonun-qoidalari bayon qilinib, ular bilan kimlar, qaysi davlatlar va mahkamalarni tanishtirish zarurligi, ularning qo‘shimcha yig‘ilish muddatlari va ushbu hujjat uchun javobgar sanaluvchi idoralar ko‘rsatiladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "esdalik yozishmalari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-187",
+   "number": 187,
+   "section": "all",
+   "question": {
+    "uz": "Diplomatik aloqalar, munosabatlar, shartnoma, bitim, muzokaralar bayonnomasi hisoblanuvchi diplomatik hujjat qaysi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "esdalik yozishmalari"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "qaydnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-188",
+   "number": 188,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjatlar toza, sifatli oq qog‘ozga yoziladi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "esdalik yozishmalari, qaydnoma"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "taklif xat, nota"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "nota, memorandum"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "bayonot, rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-189",
+   "number": 189,
+   "section": "all",
+   "question": {
+    "uz": "Davlatlarning biror masala yuzasidan o‘zaro qabul qilgan qarorlari yuzasidan bergan bayonnomasi qanday nomlanadi"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "memorandum"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "qaydnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-190",
+   "number": 190,
+   "section": "all",
+   "question": {
+    "uz": "Qaysi hujjatda har tomonlama tahlil qilingan masalalar bo‘yicha har bir davlatning fikri va o‘zaro kelishuvi bayon qilinadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "memorandum"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "qaydnoma"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "bayonot"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-191",
+   "number": 191,
+   "section": "all",
+   "question": {
+    "uz": "Tijorat yozishmalarida shartnomaga rozilik xati qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "oferta"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "avizo"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "aksept"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "so‘rovnoma"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-192",
+   "number": 192,
+   "section": "all",
+   "question": {
+    "uz": "Tijorat yozishmalarida taklif xati qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "oferta"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "avizo"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "aksept"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "so‘rovnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-193",
+   "number": 193,
+   "section": "all",
+   "question": {
+    "uz": "Sotuvchi yoki eksport qiluvchining ma’lum shartlari ko‘rsatilgan bitim (oldi-sotdi) tuzishga roziligini ifodalovchi hujjat qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "oferta"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "avizo"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "aksept"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "so‘rovnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-194",
+   "number": 194,
+   "section": "all",
+   "question": {
+    "uz": "Sotuvchi yoki eksport qiluvchining ma’lum shartlari ko‘rsatilgan bitim (oldi-sotdi) tuzishga roziligini ifodalovchi hujjat qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "taklif xat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "avizo"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "aksept"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "so‘rovnoma"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-195",
+   "number": 195,
+   "section": "all",
+   "question": {
+    "uz": "Tijorat xatlari vazifasiga ko‘ra necha turga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "2"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "3"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "4"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "5"
+     }
+    }
+   ],
+   "answer": "A",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-196",
+   "number": 196,
+   "section": "all",
+   "question": {
+    "uz": "Tijorat xatlari vazifasiga ko‘ra qanday turlarga bo‘linadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "reklamatsiya va oferta"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "so‘rov va oferta"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "so‘rov va so‘rovga javob"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "import va eksport"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-197",
+   "number": 197,
+   "section": "all",
+   "question": {
+    "uz": "Tijorat xatlarining da’vo va da’voga javob shakli qanday nomlanadi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "so‘rov"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "oferta"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "reklamatsiya"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "aksept"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-198",
+   "number": 198,
+   "section": "all",
+   "question": {
+    "uz": "Tijorat xatlarining yozilish uslubi, gap qurilishi va so‘z birikmalari ko‘proq qaysi hujjat turning uslubiga o‘zshaydi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "tashkiliy hujjat"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "diplomatik hujjat"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "ma’lumot-axborot hujjatlari"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "A va B"
+     }
+    }
+   ],
+   "answer": "B",
+   "answerSource": "file",
+   "shuffle": false,
+   "solution": null
+  },
+  {
+   "id": "acad-199",
+   "number": 199,
+   "section": "all",
+   "question": {
+    "uz": "Xat turlarining qaysi biri tashkilot nomidan yuboriladi va xat so‘nggida imzo qo‘yilmaydi?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "nota"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "da’vo xati"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "rasmiy xat"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "kafolat xati"
+     }
+    }
+   ],
+   "answer": "C",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  },
+  {
+   "id": "acad-200",
+   "number": 200,
+   "section": "all",
+   "question": {
+    "uz": "Telefonogramma matnini tayyorlashda so‘zlar soni qancha bo‘lishi kerak?"
+   },
+   "options": [
+    {
+     "key": "A",
+     "text": {
+      "uz": "chegaralanmagan"
+     }
+    },
+    {
+     "key": "B",
+     "text": {
+      "uz": "100 so‘zdan"
+     }
+    },
+    {
+     "key": "C",
+     "text": {
+      "uz": "200 so‘zdan"
+     }
+    },
+    {
+     "key": "D",
+     "text": {
+      "uz": "50 so‘zdan"
+     }
+    }
+   ],
+   "answer": "D",
+   "answerSource": "file",
+   "shuffle": true,
+   "solution": null
+  }
+ ]
+}
